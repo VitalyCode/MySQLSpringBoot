@@ -1,0 +1,274 @@
+
+10:22:42.634 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+10:22:42.637 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+10:22:42.641 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+10:22:42.644 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+10:22:42.653 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+10:22:51.289 [main] INFO  StartProgram.Main - Starting Main using Java 21.0.8 with PID 8312 (C:\Java - перезагрузка.Делай до конца\Хранение и безопасность данных\MySQL\target\classes started by User in C:\Java - перезагрузка.Делай до конца\Хранение и безопасность данных\MySQL)
+10:22:51.294 [main] INFO  StartProgram.Main - No active profile set, falling back to 1 default profile: "default"
+10:22:52.941 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+10:22:53.232 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 250 ms. Found 1 JPA repository interface.
+10:22:54.952 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8443 (https)
+10:22:54.998 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["https-jsse-nio-127.0.0.1-8443"]
+10:22:55.017 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+10:22:55.018 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+10:22:55.224 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+10:22:55.227 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3769 ms
+10:22:55.931 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+10:22:56.086 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+10:22:56.184 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+10:22:57.574 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+10:22:57.663 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+10:22:58.639 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@16ccd2bc
+10:22:58.643 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+10:22:58.875 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+10:23:00.387 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+10:23:00.501 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+10:23:01.417 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+10:23:02.000 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["https-jsse-nio-127.0.0.1-8443"]
+10:23:02.137 [main] INFO  o.a.t.u.net.NioEndpoint.certificate - Connector [https-jsse-nio-127.0.0.1-8443], TLS virtual host [_default_], certificate type [UNDEFINED] configured from keystore [C:\Users\User\.keystore] using alias [mycert] with trust store [null]
+10:23:02.159 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8443 (https) with context path '/'
+10:23:02.171 [main] INFO  StartProgram.Main - Started Main in 11.99 seconds (process running for 12.542)
+10:23:10.614 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+10:23:10.616 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+10:23:10.618 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+10:23:11.149 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - ID: 1
+10:23:11.150 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - Email: dehup182022@yandex.ru
+10:23:11.150 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - Password: defaultpass
+10:23:11.150 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - ID: 2
+10:23:11.151 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - Email: VitalicCode@yandex.ru
+10:23:11.151 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - Password: 43f334g4g4
+10:23:11.151 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - ID: 3
+10:23:11.151 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - Email: Goodpin@yandex.ru
+10:23:11.151 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - Password: 4390ut9f83hjg934
+10:23:11.151 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - ID: 4
+10:23:11.151 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - Email: Haron01@yeandex.ru
+10:23:11.151 [https-jsse-nio-127.0.0.1-8443-exec-5] INFO  S.ServicePackage.ServieClass - Password: Uhjxha2r9bbexeb5675
+10:23:43.756 [https-jsse-nio-127.0.0.1-8443-exec-4] INFO  StartProgram.Controller.Controller - Id: 5
+10:23:43.757 [https-jsse-nio-127.0.0.1-8443-exec-4] INFO  StartProgram.Controller.Controller - Почта: Hacker01russ@yandex.ru
+10:23:43.757 [https-jsse-nio-127.0.0.1-8443-exec-4] INFO  StartProgram.Controller.Controller - Пароль: Ytho9901Azw
+10:28:02.524 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+10:28:02.526 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+10:28:02.531 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+10:28:02.535 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+10:28:02.551 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+16:07:30.542 [main] INFO  StartProgram.Main - Starting Main using Java 21.0.8 with PID 14116 (C:\Java - перезагрузка.Делай до конца\Хранение и безопасность данных\MySQL\target\classes started by User in C:\Java - перезагрузка.Делай до конца\Хранение и безопасность данных\MySQL)
+16:07:30.549 [main] INFO  StartProgram.Main - No active profile set, falling back to 1 default profile: "default"
+16:07:31.654 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+16:07:31.759 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 84 ms. Found 1 JPA repository interface.
+16:07:32.849 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8443 (https)
+16:07:32.868 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["https-jsse-nio-127.0.0.1-8443"]
+16:07:32.875 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+16:07:32.875 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+16:07:33.004 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+16:07:33.008 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2343 ms
+16:07:33.371 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+16:07:33.475 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+16:07:33.541 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+16:07:34.120 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+16:07:34.166 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+16:07:34.810 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@254e9709
+16:07:34.812 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+16:07:34.959 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+16:07:36.101 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+16:07:36.191 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+16:07:37.144 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+16:07:38.514 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["https-jsse-nio-127.0.0.1-8443"]
+16:07:38.746 [main] INFO  o.a.t.u.net.NioEndpoint.certificate - Connector [https-jsse-nio-127.0.0.1-8443], TLS virtual host [_default_], certificate type [UNDEFINED] configured from keystore [C:\Users\User\.keystore] using alias [mycert] with trust store [null]
+16:07:38.812 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8443 (https) with context path '/'
+16:07:38.847 [main] INFO  StartProgram.Main - Started Main in 9.4 seconds (process running for 10.057)
+16:07:57.787 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:07:57.788 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+16:07:57.790 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+16:07:58.258 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 1
+16:07:58.259 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: dehup182022@yandex.ru
+16:07:58.259 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: defaultpass
+16:07:58.259 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 2
+16:07:58.259 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: VitalicCode@yandex.ru
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: 43f334g4g4
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 3
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: Goodpin@yandex.ru
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: 4390ut9f83hjg934
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 4
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: Haron01@yeandex.ru
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: Uhjxha2r9bbexeb5675
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 5
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: Hacker01russ@yandex.ru
+16:07:58.260 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: Ytho9901Azw
+16:08:53.778 [https-jsse-nio-127.0.0.1-8443-exec-1] INFO  StartProgram.Controller.Controller - Id: 6
+16:08:53.779 [https-jsse-nio-127.0.0.1-8443-exec-1] INFO  StartProgram.Controller.Controller - Почта: gidpin@main.ru
+16:08:53.779 [https-jsse-nio-127.0.0.1-8443-exec-1] INFO  StartProgram.Controller.Controller - Пароль: 9bbexeb5675
+16:12:23.519 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 1
+16:12:23.519 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: dehup182022@yandex.ru
+16:12:23.519 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: defaultpass
+16:12:23.519 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 2
+16:12:23.519 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: VitalicCode@yandex.ru
+16:12:23.519 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: 43f334g4g4
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 3
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: Goodpin@yandex.ru
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: 4390ut9f83hjg934
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 4
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: Haron01@yeandex.ru
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: Uhjxha2r9bbexeb5675
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 5
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: Hacker01russ@yandex.ru
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: Ytho9901Azw
+16:12:23.520 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 6
+16:12:23.521 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: gidpin@main.ru
+16:12:23.521 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: 9bbexeb5675
+16:13:57.314 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+16:13:57.318 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+16:13:57.323 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+16:13:57.326 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+16:13:57.338 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+15:50:57.389 [main] INFO  StartProgram.Main - Starting Main using Java 21.0.8 with PID 7080 (C:\Java - перезагрузка.Делай до конца\Хранение и безопасность данных\MySQL\target\classes started by User in C:\Java - перезагрузка.Делай до конца\Хранение и безопасность данных\MySQL)
+15:50:57.392 [main] INFO  StartProgram.Main - No active profile set, falling back to 1 default profile: "default"
+15:50:58.668 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+15:50:58.784 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 94 ms. Found 1 JPA repository interface.
+15:50:59.859 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8443 (https)
+15:50:59.879 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["https-jsse-nio-127.0.0.1-8443"]
+15:50:59.889 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+15:50:59.889 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+15:50:59.975 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+15:50:59.977 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2503 ms
+15:51:00.348 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+15:51:00.472 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+15:51:00.537 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+15:51:01.094 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+15:51:01.141 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+15:51:01.695 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4cd7e993
+15:51:01.697 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+15:51:01.857 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+15:51:03.086 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+15:51:03.200 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+15:51:03.748 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+15:51:04.272 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["https-jsse-nio-127.0.0.1-8443"]
+15:51:04.369 [main] INFO  o.a.t.u.net.NioEndpoint.certificate - Connector [https-jsse-nio-127.0.0.1-8443], TLS virtual host [_default_], certificate type [UNDEFINED] configured from keystore [C:\Users\User\.keystore] using alias [mycert] with trust store [null]
+15:51:04.391 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8443 (https) with context path '/'
+15:51:04.403 [main] INFO  StartProgram.Main - Started Main in 8.144 seconds (process running for 8.888)
+15:52:28.826 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+15:52:28.827 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+15:52:28.829 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+15:52:29.359 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 1
+15:52:29.360 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: dehup182022@yandex.ru
+15:52:29.360 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: defaultpass
+15:52:29.360 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 2
+15:52:29.361 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: VitalicCode@yandex.ru
+15:52:29.361 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: 43f334g4g4
+15:52:29.361 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 3
+15:52:29.361 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: Goodpin@yandex.ru
+15:52:29.361 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: 4390ut9f83hjg934
+15:52:29.361 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 4
+15:52:29.362 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: Haron01@yeandex.ru
+15:52:29.362 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: Uhjxha2r9bbexeb5675
+15:52:29.362 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 5
+15:52:29.362 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: Hacker01russ@yandex.ru
+15:52:29.362 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: Ytho9901Azw
+15:52:29.363 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - ID: 6
+15:52:29.363 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Email: gidpin@main.ru
+15:52:29.363 [https-jsse-nio-127.0.0.1-8443-exec-10] INFO  S.ServicePackage.ServieClass - Password: 9bbexeb5675
+15:53:22.419 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+15:53:22.422 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+15:53:22.428 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+15:53:22.431 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+15:53:22.442 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+16:24:22.416 [main] INFO  StartProgram.Main - Starting Main using Java 21.0.8 with PID 20056 (C:\Java - перезагрузка.Делай до конца\Хранение и безопасность данных\MySQL\target\classes started by User in C:\Java - перезагрузка.Делай до конца\Хранение и безопасность данных\MySQL)
+16:24:22.419 [main] INFO  StartProgram.Main - No active profile set, falling back to 1 default profile: "default"
+16:24:23.429 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+16:24:23.528 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 86 ms. Found 1 JPA repository interface.
+16:24:24.419 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8443 (https)
+16:24:24.442 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["https-jsse-nio-127.0.0.1-8443"]
+16:24:24.467 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+16:24:24.468 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.48]
+16:24:24.574 [main] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+16:24:24.575 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2092 ms
+16:24:24.877 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+16:24:24.974 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.6.33.Final
+16:24:25.023 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+16:24:25.509 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+16:24:25.543 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+16:24:26.022 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5c4714ef
+16:24:26.025 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+16:24:26.233 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.0.44
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+16:24:27.386 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+16:24:27.475 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+16:24:28.248 [main] WARN  o.s.b.a.o.j.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+16:24:29.100 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["https-jsse-nio-127.0.0.1-8443"]
+16:24:29.238 [main] INFO  o.a.t.u.net.NioEndpoint.certificate - Connector [https-jsse-nio-127.0.0.1-8443], TLS virtual host [_default_], certificate type [UNDEFINED] configured from keystore [C:\Users\User\.keystore] using alias [mycert] with trust store [null]
+16:24:29.309 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8443 (https) with context path '/'
+16:24:29.332 [main] INFO  StartProgram.Main - Started Main in 7.653 seconds (process running for 8.131)
+16:25:07.478 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+16:25:07.478 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+16:25:07.480 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+16:25:07.682 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 1
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: dehup182022@yandex.ru
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: defaultpass
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 2
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: VitalicCode@yandex.ru
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: 43f334g4g4
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 3
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: Goodpin@yandex.ru
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: 4390ut9f83hjg934
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 4
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: Haron01@yeandex.ru
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: Uhjxha2r9bbexeb5675
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 5
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: Hacker01russ@yandex.ru
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: Ytho9901Azw
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - ID: 6
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Email: gidpin@main.ru
+16:25:07.683 [https-jsse-nio-127.0.0.1-8443-exec-9] INFO  S.ServicePackage.ServieClass - Password: 9bbexeb5675
+16:25:36.082 [https-jsse-nio-127.0.0.1-8443-exec-8] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+16:25:37.565 [https-jsse-nio-127.0.0.1-8443-exec-4] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+16:25:37.781 [https-jsse-nio-127.0.0.1-8443-exec-10] WARN  o.s.w.s.m.s.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+16:25:48.637 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - ID: 1
+16:25:48.638 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Email: dehup182022@yandex.ru
+16:25:48.638 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Password: defaultpass
+16:25:48.638 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - ID: 2
+16:25:48.639 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Email: VitalicCode@yandex.ru
+16:25:48.639 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Password: 43f334g4g4
+16:25:48.639 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - ID: 3
+16:25:48.639 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Email: Goodpin@yandex.ru
+16:25:48.639 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Password: 4390ut9f83hjg934
+16:25:48.639 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - ID: 4
+16:25:48.639 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Email: Haron01@yeandex.ru
+16:25:48.640 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Password: Uhjxha2r9bbexeb5675
+16:25:48.640 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - ID: 5
+16:25:48.640 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Email: Hacker01russ@yandex.ru
+16:25:48.640 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Password: Ytho9901Azw
+16:25:48.640 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - ID: 6
+16:25:48.641 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Email: gidpin@main.ru
+16:25:48.641 [https-jsse-nio-127.0.0.1-8443-exec-3] INFO  S.ServicePackage.ServieClass - Password: 9bbexeb5675
+16:26:20.704 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+16:26:20.719 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+16:26:20.731 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+16:26:20.738 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+16:26:20.759 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Авторизация и Регистрация</title>
+    <base href="/web.html">
+    <link rel="icon" href="favicon.png" type="image/x-icon">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+        form {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input {
+            width: calc(100% - 22px);
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button[type="submit"] {
+            background-color: #007bff;
+        }
+        .switch-link {
+            text-align: center;
+            margin-top: 15px;
+        }
+        .switch-link a {
+            color: #007bff;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Вход в систему</h2>
+
+    <!-- Форма авторизации -->
+    <form id="loginForm" method="post" action="/web.html/login/">
+        <label>Email:</label>
+        <input type="email" name="email" required placeholder="dehup182026@yandex.ru">
+
+        <label>Пароль:</label>
+        <input type="password" name="password" required>
+
+        <button type="submit">Войти</button>
+    </form>
+
+    <div class="switch-link">
+        <a href="#" onclick="showRegisterForm()">Зарегистрироваться</a>
+    </div>
+
+    <h2 style="display:none;" id="registerTitle">Регистрация</h2>
+
+    <!-- Форма регистрации -->
+    <form id="registerForm" method="post" action="/web.html/register/" style="display:none;">
+        <label>Email:</label>
+        <input type="email" name="email" required placeholder="dehup182026@yandex.ru">
+
+        <label>Пароль:</label>
+        <input type="password" name="password" required>
+
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+
+    <div class="switch-link">
+        <a href="#" onclick="showLoginForm()">Войти</a>
+    </div>
+</div>
+
+<script>
+    function showRegisterForm() {
+        document.getElementById('loginForm').style.display = 'none';
+        document.getElementById('registerTitle').style.display = 'block';
+        document.getElementById('registerForm').style.display = 'block';
+    }
+    function showLoginForm() {
+        document.getElementById('loginForm').style.display = 'block';
+        document.getElementById('registerTitle').style.display = 'none';
+        document.getElementById('registerForm').style.display = 'none';
+    }
+</script>
+
+</body>
+</html>
